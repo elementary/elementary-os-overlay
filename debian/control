@@ -1,6 +1,6 @@
 Source: elementary-os-overlay
 Section: metapackages
-Priority: extra
+Priority: optional
 Maintainer: Sergey "Shnatsel" Davidoff <shnatsel@gmail.com>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 3.9.2
