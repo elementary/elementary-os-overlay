@@ -1,7 +1,7 @@
 Source: elementary-os-overlay
 Section: metapackages
 Priority: optional
-Maintainer: Sergey "Shnatsel" Davidoff <shnatsel@gmail.com>
+Maintainer: elementary <builds@elementary.io>
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 3.9.2
 
