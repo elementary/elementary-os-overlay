@@ -7,7 +7,7 @@ Standards-Version: 3.9.2
 
 Package: elementary-os-overlay
 Architecture: all
-Depends: ${shlibs:Depends}, ${misc:Depends}
+Depends: ${misc:Depends}
 Description: forces elementary OS overlay for some packages
  This package forces some patched packages to be installed from a ppa instead
  of using the latest version available.
