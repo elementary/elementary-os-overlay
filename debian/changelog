@@ -1,3 +1,9 @@
+elementary-os-overlay (9.0.0) resolute; urgency=low
+
+  * New upstream release.
+
+ -- Ryo Nakano <ryonakaknock3@gmail.com>  Fri, 01 Jan 2027 13:11:29 +0900
+
 elementary-os-overlay (0.1) unstable; urgency=low
 
   * Initial Release.
